@@ -1,0 +1,18 @@
+# Секретные файлы
+.env
+.env.local
+.env.*.local
+
+# Кэши и временные файлы
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Логи
+*.log
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
